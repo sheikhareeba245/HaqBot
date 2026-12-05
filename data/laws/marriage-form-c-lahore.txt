@@ -1,0 +1,12 @@
+DOCUMENT: Form C - Marriage Registration Form (Urdu title: Nikah Indraj Nama), Metropolitan Corporation Lahore, Local Government No. 17100
+NOTE: This is a marriage REGISTRATION form, not the full numbered-column Nikahnama. It has no "Column 18". Fields only:
+
+Particulars of Bride: name; CNIC no.; father's name; father's CNIC no.; age; marital status (virgin / widow / divorced); address.
+Particulars of Groom: name; CNIC no.; father's name; father's CNIC no.; age; marital status (virgin / widow / divorced); address.
+Date of marriage.
+Amount of dower (haq mehr) with detail.
+Name of the person who solemnized the marriage (nikah khwan) and his CNIC no.
+Date of entry.
+Date of issuance.
+Applicant's mobile number.
+Field Office No. and CRMS No.

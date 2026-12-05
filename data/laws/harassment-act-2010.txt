@@ -1,0 +1,78 @@
+LAW: Protection Against Harassment of Women at the Workplace Act, 2010 (Act IV of 2010)
+SOURCE: Pakistan Code, updated till 22.8.2022 (includes Amendment Act V of 2022)
+EXTENT: Whole of Pakistan (s.1).
+NOTE: Parts omitted from this file: s.2(g) full list of employer meanings, s.7(2), s.10(1) civil court powers list, s.13.
+
+SECTION 2(e) "complainant" means any person who has made a complaint to the Ombudsperson or to the Inquiry Committee on being aggrieved by an act of harassment and shall include a former employee who has been removed or dismissed from service or has resigned, and a parent or guardian where the complainant is a minor.
+
+SECTION 2(f) "employee" includes a regular, contractual, piece-rate, gig, temporary, part-time, freelance employee whether employed through express or implied contract on daily, weekly, monthly or hourly basis, and shall include a student, a performer, an artist, a sportsperson, an intern, trainee, a domestic worker, a home-based worker or an apprentice whether working for remuneration or not, or whether working on a voluntary basis or otherwise.
+
+SECTION 2(g) "employer" includes (among others) a person who owns or manages an online or customer to customer or business to customer or any other virtual or remote business, and a person or household who employs or benefits from the employment of home-based workers.
+
+SECTION 2(h) "harassment" means:
+(i) any unwelcome sexual advance, request for sexual favours, stalking or cyber stalking or other verbal, visual or written communication or physical conduct of a sexual nature or sexually demeaning attitudes, including any gestures or expression conveying derogatory connotation causing interference with work performance or creating an intimidating, hostile or offensive work environment, or the attempt to punish the complainant for refusal to comply to such a request or is made a condition for employment; or
+(ii) discrimination on basis of gender, which may or may not be sexual in nature, but which may embody a discriminatory and prejudicial mind set or notion, resulting in discriminatory behavior on basis of gender against the complainant.
+
+SECTION 2(l) "organization" means a Federal or Provincial Government Ministry, Division or department, a corporation or any autonomous or semi autonomous body, Educational Institutes, Medical facilities established or controlled by the Federal or Provincial Government or District Government or registered civil society associations or privately managed a commercial or an industrial establishment or institution, a company as defined in the Companies Act, 2017 and includes any other registered private sector organization or institution or online business.
+
+SECTION 2(n) "workplace" means the place of work or any place where services are rendered or performed by professionals, including educational institutions, gigs, concerts, studios, performance facilities, courts, highways, sporting facilities and gymnasiums, and shall include any building, factory, open area or a larger geographical area, where the activities of the organization or of employer are carried out and includes any situation that is linked to work or activity outside the office.
+
+SECTION 3 INQUIRY COMMITTEE
+(1) Each organization shall constitute an Inquiry Committee to enquire into complaints under this Act.
+(2) The Committee shall consist of three members of whom at least one member shall be a woman. One member shall be from senior management and one shall be a senior representative of the employees or a senior employee where there is no CBA. One or more members can be co-opted from outside the organization if the organization is unable to designate three members from within. A Chairperson shall be designated from amongst them.
+(3) In case a complaint is made against one of the members of the Inquiry Committee that member should be replaced by another for that particular case.
+(4) Where no competent authority is designated the organization shall designate a competent authority.
+
+SECTION 4 PROCEDURE FOR HOLDING INQUIRY
+(1) The Inquiry Committee, within three days of receipt of a written complaint, shall (a) communicate to the accused the charges and statement of allegations, with formal written receipt; (b) require the accused within seven days to submit a written defense, and on failure without reasonable cause the Committee shall proceed ex-parte; and (c) enquire into the charge and may examine oral or documentary evidence, and each party is entitled to cross-examine the witnesses against him.
+(2) The Committee may regulate its own procedure and, where applicable, apply appropriate child-sensitive procedures.
+(3) The Committee shall follow, among others: (a) statements and evidence are confidential; (b) an officer may be nominated to provide advice and assistance to each party; (c) both parties have the right to be represented or accompanied by a Collective Bargaining Agent representative, a friend or a colleague; (d) adverse action shall not be taken against the complainant or the witnesses; (e) the Committee shall ensure the employer or accused does not create any hostile environment for the complainant to pressurize her from pursuing her complaint; (f) findings shall be given in writing with reasons.
+(4) The Committee shall submit findings and recommendations to the Competent Authority within thirty days of the initiation of inquiry. If the accused is found guilty it shall recommend one or more penalties:
+ (i) Minor penalties: (a) censure; (b) withholding, for a specific period, promotion or increment; (c) stoppage, for a specific period, at an efficiency bar in the time-scale; (d) recovery of the compensation payable to the complainant from pay or any other source of the accused.
+ (ii) Major penalties: (a) reduction to a lower post or time-scale; (b) compulsory retirement; (c) removal from service; (d) dismissal from service; (da) suspension or cancellation of a professional license; (e) fine. A part of the fine can be used as compensation for the complainant. In case of the owner, the fine shall be payable to the complainant.
+(5) The Competent Authority shall impose the recommended penalty within one week of receiving the recommendations.
+(7) If the complainant is in trauma the organization will arrange psycho-social counseling or medical treatment and additional medical leave.
+(8) The organization may also offer compensation to the complainant for loss of salary or other damages.
+
+SECTION 5 POWERS OF THE INQUIRY COMMITTEE
+(1) The Committee may summon and enforce attendance of any person and examine him on oath; require production of documentary, audio or video evidence; receive evidence on affidavits; and record evidence.
+(3) The Committee may recommend to the Ombudsperson action against the complainant if allegations are found false and made with mala fide intentions.
+(4) The Committee can instruct to treat the proceedings confidential.
+
+SECTION 6 APPEAL AGAINST MINOR AND MAJOR PENALTIES
+(1) Any party aggrieved by the decision of the Competent Authority may within thirty days of written communication of the decision appeal to the Ombudsperson.
+(2) A complainant aggrieved by the decision of the Competent Authority may also appeal within thirty days to the Ombudsperson.
+(3) The Appellate Authority may confirm, set aside, vary or modify the decision within thirty days.
+
+SECTION 7 OMBUDSPERSON
+(1) The respective Governments shall appoint an Ombudsperson at the Federal and Provincial levels.
+
+SECTION 8 OMBUDSPERSON TO ENQUIRE INTO COMPLAINT
+(1) Any complainant has the OPTION to bring a complaint either to the Ombudsperson or to the Inquiry Committee.
+(2) The Ombudsperson shall within 3 days of receiving a complaint issue a written show cause notice to the accused. The accused shall submit a written defense within five days; failing that without reasonable cause the Ombudsperson may proceed ex-parte. Both parties can represent themselves.
+(4) The Ombudsperson may require any office or member of an organization to furnish information or produce any document relevant to the investigation.
+(5) The Ombudsperson shall record the decision and inform both parties and the management of the organization for implementation.
+(6) The Ombudsperson shall decide a case or appeal within ninety days.
+
+SECTION 9 REPRESENTATION TO PRESIDENT OR GOVERNOR
+Any person aggrieved by a decision of the Ombudsperson under s.8(5) may, within thirty days, make a representation to the President or Governor, who shall decide it within ninety days.
+
+SECTION 10(2) The Ombudsperson may impose any of the minor or major penalties listed in s.4(4).
+
+SECTION 11 RESPONSIBILITY OF EMPLOYER
+(1) The employer must ensure implementation of this Act: incorporate the Code of Conduct into management policy, form the Inquiry Committee and designate a Competent Authority.
+(2) Management shall display copies of the Code in English and in a language understood by the majority of employees at a conspicuous place.
+(3) If an employer fails to comply, any employee may petition the District Court; a guilty employer is liable to a fine of up to one hundred thousand rupees but not less than twenty-five thousand rupees.
+
+SECTION 12 This Act is in addition to, and not in derogation of, any other law in force.
+
+SCHEDULE - CODE OF CONDUCT (key points)
+(ii) "harassment" has the same meaning as s.2(h). A single incident having the effect of making a person uncomfortable or creating a sense of fear or panic at the workplace is also harassment.
+Three manifestations: (a) Abuse of authority: a demand by a person in authority, such as a supervisor, for sexual favors in order to keep or obtain job benefits (wage increase, promotion, training, transfer, the job itself). (b) Creating a hostile environment: unwelcome sexual advance or conduct of a sexual nature that interferes with work performance or creates an intimidating, hostile, abusive or offensive environment, or gender discrimination. A pattern is usually needed, but a single incident is enough where severe, such as physical contact or gender-based discrimination. (c) Retaliation: refusal of a sexual favor leading to limited promotions or training, distorted evaluation reports, gossip, or other limits on rights.
+(iii) Informal resolution may be through confidential mediation, advice and counseling.
+(iv) A complainant may report informally (orally or in writing) to her supervisor or a member of the Inquiry Committee.
+(vii) A complainant does NOT have to use the informal channel. She can launch a formal complaint at any time.
+(viii) A formal complaint may be made through her incharge, supervisor, CBA nominee or worker's representative, or directly to any member of the Inquiry Committee. The Committee member approached is obligated to start the investigation. The supervisor must not cover up or obstruct the inquiry.
+(x) During the investigation the employer shall make temporary adjustments so the accused and complainant do not have to interact (change of office, removal of extra charge, leave or suspension of the accused if required).
+(xi) Retaliation from either party should be strictly monitored. Filing counter-blast suits for defamation etc. is also retaliation.
+(xii) Harassment usually happens when people are alone, so evidence is hard. Staff should report offensive behavior immediately to someone they trust, even if they do not want a formal complaint at the time. Not reporting immediately does not affect the merits of the case.

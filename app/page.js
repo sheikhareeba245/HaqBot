@@ -1,4 +1,5 @@
 import QuickExit from "@/components/QuickExit";
+import HaqApp from "@/components/HaqApp";
 
 export default function Home() {
   return (
@@ -10,9 +11,7 @@ export default function Home() {
 
       <p className="tagline">Know your rights. File your complaint.</p>
 
-      <section className="card">
-        <p>Day 1: the app is live. The chat arrives on Day 2.</p>
-      </section>
+      <HaqApp />
 
       <footer className="disclaimer">
         HaqBot provides legal information for educational purposes, not formal
