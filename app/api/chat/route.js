@@ -22,13 +22,18 @@ const CACHE_VERSION = 1;
 const CACHE_SECONDS = 60 * 60 * 24; // keep for 24 hours
 
 // ---------- Connection to Upstash (only if the keys exist) ----------
-const redis =
-  process.env.UPSTASH_REDIS_REST_URL && process.env.UPSTASH_REDIS_REST_TOKEN
-    ? new Redis({
-        url: process.env.UPSTASH_REDIS_REST_URL,
-        token: process.env.UPSTASH_REDIS_REST_TOKEN,
-      })
-    : null;
+function makeRedis() {
+  try {
+    const url = (process.env.UPSTASH_REDIS_REST_URL || "").trim();
+    const token = (process.env.UPSTASH_REDIS_REST_TOKEN || "").trim();
+    if (url && token) return new Redis({ url, token });
+  } catch (err) {
+    console.error("Upstash setup failed:", err.message);
+  }
+  return null; // no Upstash: the app still works, just without limits and cache
+}
+
+const redis = makeRedis();
 
 // ---------- Rate limits ----------
 const limits = redis
