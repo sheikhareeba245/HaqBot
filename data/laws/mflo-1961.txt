@@ -1,8 +1,8 @@
 LAW: Muslim Family Laws Ordinance, 1961 (MFLO)
 SOURCE: Pakistan Code (copied sections; Talaq section includes the 2021 Fiqah-e-Jafria amendment)
-NOTE: Only the sections below are included. Section numbers marked [VERIFY] were not printed in the copied text.
+NOTE: Only the sections below are included. This is the federal text; provinces can amend it (for example Punjab amended section 5 in 2015), so details may differ by province. Section numbers checked on 10 December 2026.
 
-[VERIFY: likely section 5] REGISTRATION OF MARRIAGES
+SECTION 5 REGISTRATION OF MARRIAGES
 (1) Every marriage solemnized under Muslim Law shall be registered in accordance with this Ordinance.
 (2) For registration, the Union Council shall grant licences to persons called Nikah Registrars, but in no case more than one Nikah Registrar for any one Ward.
 (3) Every marriage not solemnized by the Nikah Registrar shall be reported to him by the person who solemnized it.
@@ -25,7 +25,7 @@ SECTION 7 TALAQ
 (5) If the wife is pregnant when talaq is pronounced, talaq is not effective until the ninety days or the end of the pregnancy, whichever is later.
 (6) A wife whose marriage ended by an effective talaq may remarry the same husband without an intervening marriage to a third person, unless the termination is for the third time.
 
-[VERIFY: likely section 9] MAINTENANCE
+SECTION 9 MAINTENANCE
 (1) If a husband fails to maintain his wife adequately, or where there are more wives than one fails to maintain them equitably, the wife (or any of the wives) may, in addition to any other legal remedy, apply to the Chairman, who shall constitute an Arbitration Council to determine the matter; the Council may issue a certificate specifying the amount to be paid as maintenance by the husband.
 (2) Either spouse may apply for revision of the certificate to the Collector within the prescribed period; the Collector's decision is final.
 (3) Any amount payable that is not paid in due time is recoverable as arrears of land revenue.

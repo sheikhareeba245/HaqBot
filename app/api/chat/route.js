@@ -18,7 +18,7 @@ const EXAMPLES = [
   "Talaq ka notice kya hota hai?",
 ];
 // Change this number whenever you change the rules or laws, so old saved answers are ignored.
-const CACHE_VERSION = 1;
+const CACHE_VERSION = 2;
 const CACHE_SECONDS = 60 * 60 * 24; // keep for 24 hours
 
 // ---------- Connection to Upstash (only if the keys exist) ----------
@@ -45,6 +45,7 @@ const limits = redis
   : null;
 
 // Returns a message if she is over a limit, or null if she may continue.
+  if (process.env.DISABLE_LIMITS === "true") return null; // for local testing only
 async function checkLimits(ip) {
   if (!limits) return null; // no Upstash keys (for example on your laptop): no limits
   try {

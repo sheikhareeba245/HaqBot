@@ -1,8 +1,8 @@
 LAW: Dissolution of Muslim Marriages Act, 1939 (DMMA)
 SOURCE: Pakistan Code
-NOTE: Section number not printed in copied text. [VERIFY: likely section 2]
+NOTE: Section numbers checked on 10 December 2026.
 
-GROUNDS FOR DECREE FOR DISSOLUTION OF MARRIAGE
+SECTION 2 GROUNDS FOR DECREE FOR DISSOLUTION OF MARRIAGE
 A woman married under Muslim Law shall be entitled to obtain a decree for the dissolution of her marriage on any one or more of the following grounds:
 (i) that the whereabouts of the husband have not been known for a period of four years;
 (ii) that the husband has neglected or has failed to provide for her maintenance for a period of two years;

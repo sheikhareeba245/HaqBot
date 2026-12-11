@@ -1,8 +1,8 @@
 LAW: Prevention of Electronic Crimes Act, 2016 (PECA)
 SOURCE: Pakistan Code (copied sections; footnotes show amendments up to 2025)
-NOTE: Section numbers for "dignity" and "cyber stalking" were not printed in the copied text. [VERIFY]
+NOTE: Section numbers checked on 10 December 2026. Cyber crime complaints are moving from the FIA Cyber Crime Wing to the NCCIA.
 
-[VERIFY: likely section 20] OFFENCES AGAINST DIGNITY OF A NATURAL PERSON
+SECTION 20 OFFENCES AGAINST DIGNITY OF A NATURAL PERSON
 (1) Whoever intentionally and publicly exhibits or displays or transmits any information through any information system, which he knows to be false, and intimidates or harms the reputation or privacy of a natural person, shall be punished with imprisonment up to three years or fine up to one million rupees or both. (Does not apply to content aired by licensed broadcast media.)
 (2) Any aggrieved person, or guardian where a minor, may apply to the Authority for removal, destruction of or blocking access to such information; the Authority shall forthwith pass such orders as are reasonable.
 
@@ -11,7 +11,7 @@ SECTION 21 OFFENCES AGAINST MODESTY OF A NATURAL PERSON AND MINOR
 (2) If committed with respect to a minor: imprisonment up to seven years and fine up to five million rupees. A repeat offender with respect to a minor: imprisonment of ten years and fine.
 (3) Any aggrieved person, or guardian where a minor, may apply to the Authority for removal, destruction of or blocking access to such information; the Authority shall forthwith pass such orders as are reasonable.
 
-[VERIFY: likely section 24] CYBER STALKING
+SECTION 24 CYBER STALKING
 (1) A person commits cyber stalking who, with intent to coerce or intimidate or harass any person, uses an information system, the Internet, a website, electronic mail or any similar means to: (a) follow a person or contact or attempt to contact such person repeatedly despite a clear indication of disinterest; (b) monitor the use by a person of the internet, electronic mail, text message or any other electronic communication; (c) watch or spy upon a person in a manner that results in fear of violence or serious alarm or distress; or (d) take a photograph or make a video of any person and display or distribute it without consent in a manner that harms the person.
 (2) Punishment: imprisonment up to three years or fine up to one million rupees or both. If the victim is a minor: up to five years or fine up to ten million rupees or both.
 (3) Any aggrieved person, or guardian where a minor, may apply to the Authority for removal or blocking of such information.

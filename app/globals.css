@@ -73,3 +73,15 @@ body {
   .print-note { margin-top: 16px; font-family: Georgia, serif; }
   @page { margin: 2cm; }
 }
+/* Phone polish */
+button, .link, .chip, .pick-card, .tab, .back { min-height: 44px; }
+.bubble { overflow-wrap: anywhere; }
+.bubble:dir(rtl) { line-height: 2; font-size: 1.1rem; }
+.chat-log { max-height: 55vh; max-height: 55dvh; }
+.privacy { margin: 16px 0; color: #e2d6f2; font-size: 0.9rem; }
+.privacy summary { cursor: pointer; font-weight: 700; color: #ffc457; min-height: 44px; display: flex; align-items: center; }
+.privacy ul { padding-left: 18px; line-height: 1.5; }
+@media (max-width: 400px) {
+  .page { padding: 12px; }
+  .tab { font-size: 0.75rem; padding: 8px 4px; }
+}

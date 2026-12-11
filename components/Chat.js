@@ -73,7 +73,16 @@ export default function Chat({ onOpenLetter }) {
       }
     } catch (e) {
       if (e.name === "AbortError") return;
-      setMessages([...next, { role: "assistant", content: e.message }]);
+      const offline = e instanceof TypeError; // fetch fails this way when the internet is gone
+      setMessages([
+        ...next,
+        {
+          role: "assistant",
+          content: offline
+            ? "No internet connection, or it is too slow. Please check your connection and try again."
+            : e.message,
+        },
+      ]);
     } finally {
       setLoading(false);
     }
@@ -106,7 +115,7 @@ export default function Chat({ onOpenLetter }) {
 
         {messages.map((m, i) => (
           <div key={i} className={`bubble ${m.role}`} dir="auto">
-            {m.content ? renderText(m.content) : "..."}
+            {m.content ? renderText(m.content) : "Thinking..."}
           </div>
         ))}
 
@@ -135,6 +144,7 @@ export default function Chat({ onOpenLetter }) {
           Send
         </button>
       </form>
+      <p className="note">Please do not type your full name, phone number or address in the chat.</p>
     </div>
   );
 }
